@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+.streamlit/secrets.toml
+uploads/*
+!uploads/.gitkeep
+exports/*
+!exports/.gitkeep
