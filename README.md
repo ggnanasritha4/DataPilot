@@ -70,5 +70,3 @@ DataPilot/
 - The AI sees column names, a small sample and summary statistics, not the full dataset. Calculations are done by the SQL it writes.
 - Do not expose the app publicly without authentication, rate limiting and data-access controls.
 
-## Screenshots
-_Add screenshots of the Overview, Cleaning, AI Analyst and Visualization pages here._
