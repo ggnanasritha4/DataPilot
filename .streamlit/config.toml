@@ -1,3 +1,4 @@
+
 [theme]
 base = "dark"
 primaryColor = "#6c8cff"
@@ -8,7 +9,7 @@ font = "sans serif"
 
 [server]
 maxUploadSize = 200
-headless = false
+headless = true
 
 [browser]
 gatherUsageStats = false
